@@ -9,45 +9,81 @@
   </p>
 </p>
 
-# Django React Ecommerce
+# Django React Ecommerce Project
 
-<p align="center">
-  <a href="https://youtu.be/RG_Y7lIDXPM"><img src="https://github.com/justdjango/django-react-ecommerce/blob/master/thumbnail.png" width="290"></a>
-</p>
+This is a Django and React ecommerce project that allows users to create accounts, add items to their cart, and purchase items using Stripe.
 
-This repository contains a Django and React ecommerce project. Among other functionality, users can create their account, add items to their cart and purchase those items using Stripe.
+## Features
 
-[Watch the tutorials on how to build this project](https://youtu.be/RG_Y7lIDXPM)
+- User authentication and registration
+- Product catalog with categories
+- Shopping cart functionality
+- Stripe payment integration
+- Responsive design with React frontend
+- Django REST API backend
 
-## Backend development workflow
+## Project Structure
 
-```json
-virtualenv env
-source env/bin/activate
-pip install -r requirements.txt
-python manage.py runserver
+```
+react_web/
+├── core/                 # Django app for core functionality
+├── home/                 # Django app for home and settings
+├── src/                  # React frontend source code
+├── public/               # React public assets
+├── manage.py            # Django management script
+├── requirements.txt     # Python dependencies
+└── package.json         # Node.js dependencies
 ```
 
-## Frontend development workflow
+## Setup Instructions
 
-```json
-npm i
+### Backend (Django)
+
+1. Install Python dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+2. Run Django migrations:
+```bash
+python manage.py migrate
+```
+
+3. Start Django development server:
+```bash
+python manage.py runserver 8000
+```
+
+### Frontend (React)
+
+1. Install Node.js dependencies:
+```bash
+npm install
+```
+
+2. Start React development server:
+```bash
 npm start
 ```
 
-## For deploying
+## Development Workflow
 
-```json
-npm run build
-```
+- Backend runs on: http://localhost:8000
+- Frontend runs on: http://localhost:3000
+- API endpoints are available at: http://localhost:8000/api/
 
----
+## Technologies Used
 
-<div align="center">
+- **Backend**: Django 2.2.13, Django REST Framework
+- **Frontend**: React 16.8.6, Redux, Semantic UI
+- **Database**: SQLite (development)
+- **Payment**: Stripe
+- **Authentication**: Django Allauth
 
-<i>Other places you can find us:</i><br>
+## Contributing
 
-<a href="https://www.youtube.com/channel/UCRM1gWNTDx0SHIqUJygD-kQ" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23E4405F.svg?&style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://www.twitter.com/justdjangocode" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231877F2.svg?&style=flat-square&logo=twitter&logoColor=white" alt="Twitter"></a>
+This project is maintained by [Your Name]. Feel free to submit issues and pull requests.
 
-</div>
+## License
+
+This project is open source and available under the [MIT License](LICENSE).
